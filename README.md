@@ -18,7 +18,9 @@ A school website developed by a team of 2 members. The website provides visitors
 
 1. Clone or download this repository.
 2. Open the project folder.
-3. Open `index.html` in your preferred web browser.
+3. Open `home/index.html` in your preferred web browser to view the Home page.
+
+The Home page's markup, styles, and JavaScript are in the `home` folder.
 
 ## Future Improvements
 
